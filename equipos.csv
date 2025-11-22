@@ -1,0 +1,6 @@
+EQUIPO_ID,NOMBRE_EQUIPO,CATEGORIA,ESTADO_ACTUAL,FECHA_REGISTRO,DESCRIPCION
+1,Laptop HP 15,Computadora,Disponible,2023-11-01, EQUIPO 1
+2,Drone X500,Dron,En uso,2023-06-15, EQUIPO 2
+3,Samsung Galaxy S22,Celular,En reparación,2023-09-10, EQUIPO 3
+4,iPhone 14 Pro,Celular,Disponible,2023-10-05, EQUIPO 4
+5,PC Gaming ROG,Computadora,En uso,2023-08-20, EQUIPO 5
